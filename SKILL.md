@@ -31,9 +31,9 @@ Use the documents skill for DOCX authoring and visual verification. Preserve the
 
 ## Compile the PDF
 
-Convert the approved summary and only the requested student report files to PDF. Preserve each report's content and order. Put the summary first. On the first page of each appended report, add a centered `【姓名】` heading in available top whitespace; do not add a separate title page or cover report content. For an English name, use a Latin font for the name so letters do not spread apart. If the original report repeats a conflicting name at the top, correct the presented PDF without obscuring report content.
+Convert the approved summary and only the requested student report files to PDF. Preserve each report's content and order. Put the summary first. Export the summary PDF through Word or another DOCX renderer so dates and table text retain their native centering; do not draw replacement text onto the PDF. On the first page of each appended report, add a centered `【姓名】` heading in available top whitespace; do not add a separate title page or cover report content. For an English name, use a Latin font for the name so letters do not spread apart. If the original report repeats a conflicting name at the top, correct the presented PDF without obscuring report content.
 
-Use the PDF skill to render and inspect every final page. Check the page count, first-page titles, section starts, spelling, absence of blank pages, and readable tables/figures. When a report is Markdown, preserve its tables and diagrams where practical; do not silently drop source sections. Keep final DOCX and compiled PDF as separate deliverables.
+Use the PDF skill to render and inspect every final page. Check the page count, first-page titles, section starts, spelling, absence of blank pages, and readable tables/figures. When a report is Markdown, preserve its tables and diagrams where practical; do not silently drop source sections. Name the compiled file `代码缺陷检测课题组总结报告{会议序号}.pdf`, using Arabic digits (for example, `代码缺陷检测课题组总结报告46.pdf`). Keep final DOCX and compiled PDF as separate deliverables.
 
 ## Optional email draft
 
