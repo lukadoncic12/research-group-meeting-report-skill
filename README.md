@@ -2,9 +2,11 @@
 
 > **西北工业大学 + 新加坡国立大学 软件缺陷检测组会** 会议总结报告自动化编写 Skill
 
-![命苦组会秘书](assets/mingku-banner.jpg)
+<p align="center">
+  <img src="assets/banner.jpg" alt="勇敢的小羊" width="320" />
+</p>
 
-> *每周四下午 4 点开完组会，面对几万字语音转写纪要 + 一堆格式各异的 PDF / Word / Markdown 汇报，还要调模板、对编号、贴姓名、合订 PDF……把命苦组会秘书从重复劳动里解救出来。*
+> *每周四下午 4 点开完组会，轻松整理会议纪要与各位同学的 PDF / Word / Markdown 汇报，自动排版并合订成稿，高效完成每周总结报告。*
 
 ---
 
