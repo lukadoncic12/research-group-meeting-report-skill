@@ -23,47 +23,11 @@
 
 - **材料核对与缺项追问**：自动比对当次会议序号、日期时间、实际汇报名单与会议秘书，缺项或冲突一次性确认，绝不臆造序号或日期。
 - **纪要结构化提炼**：结合会议纪要与个人汇报，自动梳理「会议内容」「会议结论」「下周任务」三栏，逐人对齐进展与待办，按课题组规范添加编号与全角括号署名。
-- **原位保留模板版式**：通过 `scripts/fill_summary.py` 复用内置 Word 模板的标题样式、自动编号、页眉水印与固定栏目，自动生成中文序号标题与阿拉伯数字文件名。
-- **多格式报告自动合订**：通过 `scripts/compile_pdf.py` 将总结与学生提交的 `PDF` / `Word (.docx)` / `Markdown (.md)` 报告按顺序转换并拼接为完整合订 PDF，并在每份附件首页居中标注 `【姓名】`。
+- **原位保留模板版式**：通过 `scripts/fill_summary.py` **复用内置 Word 模板的标题样式**、自动编号、页眉水印与固定栏目，自动生成中文序号标题与阿拉伯数字文件名。
+- **多格式报告自动合订**：通过 `scripts/compile_pdf.py` **将总结与学生提交的 `PDF` / `Word (.docx)` / `Markdown (.md)` 报告按顺序转换并拼接为完整合订 PDF，并在每份附件首页居中标注 `【姓名】`。**
 
 ---
 
-## 目录结构
-
-```text
-research-group-meeting-report/
-├── SKILL.md                             # Skill 核心指令与工作流
-├── README.md                            # 项目说明文档
-├── references/
-│   ├── group-conventions.md             # 课题组固定栏、姓名校对与填写约定
-│   └── production.md                    # JSON 格式、脚本调用与成品验收说明
-├── scripts/
-│   ├── fill_summary.py                  # 按 JSON 数据填充 Word 总结模板
-│   └── compile_pdf.py                   # 转换并合订 Word 总结与多格式学生报告
-└── assets/
-    ├── meeting-summary-template.docx    # 内置组会总结 Word 模板
-    ├── example-43.pdf                   # 版式参考示例
-    └── mingku-banner.jpg                # README 配图
-```
-
----
-
-## 运行环境依赖
-
-内置自动化脚本需要以下环境（支持 `uv run` 自动解析 Python 依赖）：
-
-- **Python** ≥ 3.9
-- **Python 依赖**：`lxml >= 4.9`、`pymupdf >= 1.24.4`
-- **Word 转 PDF**：`LibreOffice`（`soffice`）或本地 Microsoft Word 导出
-- **Markdown 转 Word/PDF**（仅附件含 `.md` 时需要）：`pandoc` 或 `pypandoc-binary`
-
-安装 Python 依赖示例：
-
-```bash
-pip install "lxml>=4.9" "pymupdf>=1.24.4" pypandoc-binary
-```
-
----
 
 ## 安装与使用
 
