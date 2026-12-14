@@ -67,12 +67,21 @@ pip install "lxml>=4.9" "pymupdf>=1.24.4" pypandoc-binary
 
 ## 安装与使用
 
-### 1. 安装 Skill
+### 1. 安装 Skill（推荐：直接发提示词给 Agent）
 
-将本仓库内容放入对应 Agent 的 Skills 目录：
+不需要手动配置目录，直接在 **Cursor / Codex / Claude Code** 等 AI Agent 对话框中复制发送下面任意一句提示词即可：
 
-- **Cursor 个人 Agent Store**：`<Your Agent Store>/files/skills/research-group-meeting-report/`
-- **本机 Cursor / Codex / Agents**：`~/.cursor/skills/`、`~/.codex/skills/` 或 `~/.agents/skills/`
+```text
+请帮我从 GitHub 安装 https://github.com/lukadoncic12/research-group-meeting-report-skill 这个 Skill，安装完成后检查并安装运行所需的 Python 依赖（lxml、pymupdf、pypandoc-binary）。
+```
+
+如果你只想安装 Skill 本身、稍后再配置环境，也可以直接发送：
+
+```text
+从 GitHub 安装 https://github.com/lukadoncic12/research-group-meeting-report-skill
+```
+
+> Agent 会自动拉取仓库，并将 Skill 放入当前工具对应的 Skills 目录（如 Cursor 个人 Agent Store、`~/.cursor/skills/`、`~/.codex/skills/` 或 `~/.agents/skills/`）。安装完成后，**新开一个对话**即可生效。
 
 ### 2. 日常使用
 
