@@ -74,6 +74,8 @@ def sections(data):
         # An explicit null is reserved for a confirmed exception.
         if person["task"] is not None:
             action = required(person["task"], name + "的下周任务").rstrip("。")
+            if "待确认" in action or "待补充" in action:
+                raise ValueError(f"{name}的下周任务不得填写“待确认/待补充”，请直接结合汇报内容自行拟定具体任务")
             tasks.append(f"{action}。（{name}）")
     conclusions = data["conclusions"]
     if not isinstance(conclusions, list) or not conclusions:
