@@ -70,7 +70,11 @@ def sections(data):
         if not isinstance(progress, list):
             raise ValueError(f"请核对{name}的汇报内容")
         for point in progress:
-            content.append(f"{name}：{required(point, name + '的进展')}")
+            item = required(point, name + "的进展")
+            for prefix in (f"{name}：", f"{name}:"):
+                if item.startswith(prefix):
+                    item = item[len(prefix):].lstrip()
+            content.append(item)
         # An explicit null is reserved for a confirmed exception.
         if person["task"] is not None:
             action = required(person["task"], name + "的下周任务").rstrip("。")
