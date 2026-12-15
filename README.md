@@ -1,6 +1,6 @@
 # Research Group Meeting Report Skill
 
-> **西北工业大学 + 新加坡国立大学 软件缺陷检测组会** 会议总结报告自动化编写 Skill
+> **西北工业大学 + 南洋理工大学 软件缺陷检测组会** 会议总结报告自动化编写 Skill
 
 <p align="center">
   <img src="assets/banner.jpg" alt="勇敢的小羊" width="320" />
@@ -12,7 +12,7 @@
 
 ## 简介
 
-本仓库是一个面向 AI Coding Agent（Cursor / Codex 等）的 Agent Skill，用于**西北工业大学 + 新加坡国立大学 软件缺陷检测课题组**每周研讨会总结报告的自动化整理与成稿交付。
+本仓库是一个面向 AI Coding Agent（Cursor / Codex 等）的 Agent Skill，用于**西北工业大学 + 南洋理工大学 软件缺陷检测课题组**每周研讨会总结报告的自动化整理与成稿交付。
 
 只需提供当次会议信息、会议纪要（如元宝等工具生成的转写/纪要）以及各位汇报同学的原始报告，Agent 即可按课题组既定版式与填写约定，自动输出：
 
